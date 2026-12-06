@@ -1,0 +1,18 @@
+Only CUET? (OurMocks reel 4): credits and licences
+
+Picture, music and sound effects: original, made in code for this film (no samples, no stock).
+
+Code
+- px.js, font.js, ui.js: from the 16-bit Pixel RPG style of Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar),
+  MIT License, Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab. Changed: px.js resized to 180x320 and given
+  OurMocks protected colours. The pixel font in font.js is that library's original font.
+- main.js (sprites, scene, timeline), voice.py, music/score.py, mix.py, build.sh: written for this film.
+  Films made with the library are the maker's own (Lemo-Opuscar LICENSE, "Films you make").
+
+Voices
+- Microsoft Edge neural text-to-speech via edge-tts (https://github.com/rany2/edge-tts):
+  hi-IN-SwaraNeural (Sharma Aunty), en-IN-NeerjaExpressiveNeural (Meera).
+  An online Microsoft service: check Microsoft's terms before commercial use.
+
+Brand
+- OurMocks name and colours: the client's own. No exam-body logos are used.

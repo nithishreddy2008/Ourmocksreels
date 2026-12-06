@@ -1,0 +1,23 @@
+The Door (OurMocks reel 3): credits and licences
+
+Picture, music and sound effects: original, made in code for this film (no samples, no stock).
+
+Code
+- toon.js: the cartoon vector engine from the Sci-Fi Sitcom Toon style of Lemo-Opuscar
+  (https://github.com/lemomo-ai/lemo-opuscar), MIT License, Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab.
+  Changed: frame size set to 1080x1920. Films made with the library are the maker's own (Lemo-Opuscar LICENSE, "Films you make").
+- chars.js, main.js, story.js, voice.py, music/score.py, mix.py, build.sh: written for this film.
+
+Voices
+- Microsoft Edge neural text-to-speech via edge-tts (https://github.com/rany2/edge-tts):
+  en-IN-PrabhatNeural (Papa), en-IN-NeerjaExpressiveNeural (Meera).
+  An online Microsoft service: check Microsoft's terms before commercial use.
+
+Fonts (SIL Open Font License 1.1, from Google Fonts, self-hosted in fonts/)
+- Baloo 2 (Ek Type)
+- Titan One (Rodrigo Fuenzalida, Pablo Impallari)
+- VT323 (Peter Hull)
+
+Brand
+- OurMocks logo (logo.svg): the client's own mark.
+- No IISER, NISER, NTA or COMEDK logos are used; the exam names appear as plain words.

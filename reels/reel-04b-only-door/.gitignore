@@ -1,0 +1,9 @@
+out/
+voice/*.wav
+voice/*.mp3
+voice/.cache/
+voices/
+mix.wav
+events.json
+fonts/*.ttf
+.measure.wav

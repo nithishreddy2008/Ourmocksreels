@@ -1,0 +1,51 @@
+1
+00:00:00,200 --> 00:00:04,550
+PAPA: Beta... if JEE doesn't work out... then what?
+
+2
+00:00:04,600 --> 00:00:07,100
+MEERA: Then IISER, Papa.
+
+3
+00:00:07,150 --> 00:00:09,770
+PAPA: IISER? Without JEE?
+
+4
+00:00:09,820 --> 00:00:14,200
+MEERA: Different exam. I. A. T.
+
+5
+00:00:14,250 --> 00:00:17,250
+PAPA: Since when do we have that?
+
+6
+00:00:17,300 --> 00:00:20,080
+MEERA: Since you never asked.
+
+7
+00:00:20,450 --> 00:00:22,770
+MEERA: Seven IISERs.
+
+8
+00:00:22,820 --> 00:00:25,350
+MEERA: Five-year BS-MS.
+
+9
+00:00:25,400 --> 00:00:28,350
+MEERA: A lab from the first year.
+
+10
+00:00:28,400 --> 00:00:32,130
+PAPA: ...Where do you even practise for this?
+
+11
+00:00:32,180 --> 00:00:36,900
+MEERA: Comment IAT. OurMocks will send you the guide.
+
+12
+00:00:37,300 --> 00:00:40,350
+PAPA: And if IAT doesn't work out?
+
+13
+00:00:41,350 --> 00:00:44,400
+MEERA: Then... three more doors.

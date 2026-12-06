@@ -1,0 +1,89 @@
+[
+ {
+  "id": "a1",
+  "text": "Only CUET? Not JEE?",
+  "say": "Only C U E T? Not J E E?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "asr": "Only C U E T not J E E"
+ },
+ {
+  "id": "m1",
+  "text": "You hear it at every function.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+14%",
+  "pitch": "+3Hz"
+ },
+ {
+  "id": "m3",
+  "text": "Aunty says CUET is just English and GT. In the biryani queue.",
+  "say": "Aunty says C U E T is just English and G T. In the biryani queue.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+14%",
+  "pitch": "+3Hz",
+  "asr": "Aunty says C U E T is just English and G T In the biryani queue"
+ },
+ {
+  "id": "m4",
+  "text": "Wrong. Maths is a full CUET subject.",
+  "say": "Wrong. Maths is a full C U E T subject.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+14%",
+  "pitch": "+3Hz",
+  "asr": "Wrong Maths is a full C U E T subject"
+ },
+ {
+  "id": "m5",
+  "text": "Mamaji asks: where will you practise?",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+14%",
+  "pitch": "+3Hz",
+  "say": "Maa-maa-ji asks. Where will you practise?",
+  "asr": "Bama Ji asks where will you practice"
+ },
+ {
+  "id": "m6",
+  "text": "Fifteen full Maths mock tests.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+0%",
+  "pitch": "+3Hz",
+  "say": "Fifteen full maths, mock tests.",
+  "asr": "15 full maths mock tests"
+ },
+ {
+  "id": "m7",
+  "text": "Rohan asks who checks them.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+14%",
+  "pitch": "+3Hz",
+  "say": "Rohan asks who checks them."
+ },
+ {
+  "id": "m8",
+  "text": "Professors and PhD scholars. Every test.",
+  "say": "Professors, and P H D scholars. Every test.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+14%",
+  "pitch": "+3Hz",
+  "asr": "Professors and PhD scholars Every test"
+ },
+ {
+  "id": "m9",
+  "text": "Comment MATHS for the CUET Maths guide.",
+  "say": "Comment Maths, for the C U E T Maths guide.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+14%",
+  "pitch": "+3Hz",
+  "asr": "Comment Maths for the CUET Maths guide"
+ },
+ {
+  "id": "m10",
+  "text": "Only CUET? Yes. Only CUET.",
+  "say": "Only C.U.E.T.? Yes. Only C.U.E.T.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+6%",
+  "pitch": "+3Hz",
+  "asr": "Only C U E T Yes Only C U E T"
+ }
+]

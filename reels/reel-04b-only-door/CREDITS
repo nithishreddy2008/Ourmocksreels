@@ -1,0 +1,19 @@
+The Only Door (OurMocks reel 4): credits and licences
+
+Picture: made in code for this film, in the Isometric People Scene style of Lemo-Opuscar
+(https://github.com/lemomo-ai/lemo-opuscar), MIT License, Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab.
+- engine.js, kit.js, tools/motion_check.mjs: from the library (kit.js changed: portrait 1080x1920, OurMocks blue accent,
+  Latin per-letter floor type, hair colours). film.js, main.js, audio.py, voice.py, build.sh: written for this film.
+
+Font: Newsreader (Production Type), SIL Open Font License 1.1 (fonts/OFL-Newsreader.txt).
+
+Music: original score written for this film, played on sampled instruments:
+- Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Sound effects: synthesised in code for this film.
+
+Voices: Microsoft Edge neural text-to-speech via edge-tts (https://github.com/rany2/edge-tts):
+hi-IN-SwaraNeural (Aunty), en-IN-NeerjaExpressiveNeural (Meera). An online Microsoft service: check Microsoft's terms before commercial use.
+
+Brand: OurMocks name and colours are the client's own. No university or exam-body logos are used; "CUET UG", "JEE Main"
+and "DU" appear only as plain text naming the exams and the university.

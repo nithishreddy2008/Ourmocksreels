@@ -1,0 +1,83 @@
+[
+ {
+  "id": "a1",
+  "text": "CUET? That's just your backup, right?",
+  "say": "C U E T? That's just your backup, right?",
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "+22%",
+  "pitch": "+0Hz",
+  "asr": "C U E T that's just your backup right"
+ },
+ {
+  "id": "m1",
+  "text": "Stop calling CUET a backup.",
+  "say": "Stop calling C U E T a backup.",
+  "asr": "Stop calling C U E T a backup",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+10%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m2",
+  "text": "For B.Sc Maths at DU, it's the only door.",
+  "say": "For B S C Maths at D U, it's the only door.",
+  "asr": "For B S C Maths at D U it's the only door",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+10%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m3",
+  "text": "And Maths isn't an add-on.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+10%",
+  "pitch": "+2Hz",
+  "asr": "And Maths isn't an add-on"
+ },
+ {
+  "id": "m4",
+  "text": "It's a full paper of its own.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+10%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m5",
+  "text": "So we built fifteen complete mock tests for Maths.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+8%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m6",
+  "text": "On the real pattern.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+10%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m7",
+  "text": "Every one checked by professors and PhD scholars.",
+  "say": "Every one checked by professors and P H D scholars.",
+  "asr": "Every one checked by professors and P H D scholars",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+10%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m8",
+  "text": "Comment MATHS for the free Maths PYQ guide.",
+  "say": "Comment MATHS, for the free Maths P. Y. Q. guide.",
+  "asr": "Comment Maths for the free Maths P Y Q guide",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+16%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m9",
+  "text": "Backup? No. The only door.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+10%",
+  "pitch": "+2Hz"
+ }
+]

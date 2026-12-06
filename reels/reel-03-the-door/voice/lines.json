@@ -1,0 +1,114 @@
+[
+ {
+  "id": "d1",
+  "text": "Beta... if JEE doesn't work out... then what?",
+  "say": "Beta... if J E E doesn't work out... then what?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "-4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "m1",
+  "text": "Then IISER, Papa.",
+  "say": "Then, Eyezerr, Papa.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "-6%",
+  "pitch": "+3Hz",
+  "asr": "Then Isa Papa"
+ },
+ {
+  "id": "d2",
+  "text": "IISER? Without JEE?",
+  "say": "Eyezer? Without J E E?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+8%",
+  "pitch": "+4Hz",
+  "asr": "Iser without JEE"
+ },
+ {
+  "id": "m2",
+  "text": "Different exam. I. A. T.",
+  "say": "Different exam. I, A, Tee.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "-4%",
+  "pitch": "+3Hz",
+  "asr": "Different exam IAT"
+ },
+ {
+  "id": "d3",
+  "text": "Since when do we have that?",
+  "say": "Since when do we have that?!",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+6%",
+  "pitch": "+3Hz"
+ },
+ {
+  "id": "m3",
+  "text": "Since you never asked.",
+  "say": "Since you never asked.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "-6%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "m4",
+  "text": "Seven IISERs.",
+  "say": "Seven. Eyezers.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+0%",
+  "pitch": "+3Hz",
+  "asr": "7 Isers"
+ },
+ {
+  "id": "m5",
+  "text": "Five-year BS-MS.",
+  "say": "Five year, B S, M S.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+4%",
+  "pitch": "+3Hz",
+  "asr": "5 Your BS MS"
+ },
+ {
+  "id": "m6",
+  "text": "A lab from the first year.",
+  "say": "A lab, from the first year.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+6%",
+  "pitch": "+3Hz"
+ },
+ {
+  "id": "d4",
+  "text": "...Where do you even practise for this?",
+  "say": "Where do you even practise for this?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "-10%",
+  "pitch": "-3Hz",
+  "asr": "Where do you even practice for this?"
+ },
+ {
+  "id": "m7",
+  "text": "Comment IAT. OurMocks will send you the guide.",
+  "say": "Comment, I. A. Tee. Our Mocks will send you the guide.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "+0%",
+  "pitch": "+3Hz",
+  "asr": "Comment IAT Our mocks will send you the guide"
+ },
+ {
+  "id": "d5",
+  "text": "And if IAT doesn't work out?",
+  "say": "And if I, A, Tee, doesn't work out?",
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+0%",
+  "pitch": "+2Hz",
+  "asr": "And if I. A. T. doesn't work out?"
+ },
+ {
+  "id": "m8",
+  "text": "Then... three more doors.",
+  "say": "Then... three more doors.",
+  "voice": "en-IN-NeerjaExpressiveNeural",
+  "rate": "-8%",
+  "pitch": "+3Hz"
+ }
+]
