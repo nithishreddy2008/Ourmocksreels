@@ -1,4 +1,34 @@
-# OurMocks · Weekly content plan (v2, 24 Nov 2026)
+# OurMocks · Weekly content plan (v3, 6 Dec 2026)
+
+v3 keeps the v2 rhythm below and adds the rules from 29 Nov and 6 Dec. The live week-by-week plan is `../instagram/plan.md`; operating rules are in `../CLAUDE.md`.
+
+## What changed from v2
+| v2 (24 Nov) | v3 (29 Nov – 6 Dec) |
+|---|---|
+| Hooks from the 26 formulas | **Every hook opens on a real fear** (students vs seats, lost marks, a lost year) **and the same post shows the path** |
+| "CUET", "IAT", "NEST" | **Year on every exam name:** CUET UG 2027, IAT 2027, NEST 2027, COMEDK UGET 2027 |
+| PDFs made by the user | **Claude makes the PDFs** in one branded template, with diagrams from `diagram-design`. First one goes to the user as a sample for approval |
+| Keyword on most reels | **Keyword on every reel**, one keyword = one PDF or link |
+| Cartoon skits in any style | Professional styles only; Pixel RPG rejected 28 Nov |
+
+## Keyword map and reel status
+| Reel | Keyword | Sends | Reel status | PDF status |
+|---|---|---|---|---|
+| Reel 3 · The Door (IAT 2027) | IAT | IAT 2027 PYQ analysis guide | built | v1 by the user; rebuild in new template |
+| Reel 4 · Only CUET (pixel) | MATHS | CUET UG 2027 Maths PYQ guide | rejected, not posted | — |
+| Reel 4 · The Only Door (`reel-04b-only-door`) | MATHS | CUET UG 2027 Maths PYQ guide | built | to build in new template |
+| Reel 5 · 16 lakh vs 18,826 (fear → 5 doors) | PATH | 2027 exam map | to build | **first PDF: sample for approval** |
+| Reel 6 · CUET UG 2027 Maths PYQ by hand | MATHS | same Maths guide | to build | — |
+| Reel 7 · IAT 2027: 1.86 lakh vs 2,343 seats | IAT | IAT guide | to build | — |
+| NEST 2027 carousel | NEST | NEST 2027 guide | to build | to build |
+| COMEDK reel (later) | COMEDK | COMEDK UGET 2027 guide | — | to build |
+| Proof reels | TEST | link: ourmocks.com/test-series | — | link only |
+
+The week of 30 Nov – 5 Dec slipped while the reels and PDFs were reworked; the same running order moves to the next posting week.
+
+---
+
+## Previous version: v2 (24 Nov 2026)
 
 Merges `OURMOCKS_REEL_STRATEGY.md` (v1) with the Meta growth audit of 24 Nov. Where they disagree, the audit wins on **format and cadence**, and the strategy wins on **claims and brand safety**.
 

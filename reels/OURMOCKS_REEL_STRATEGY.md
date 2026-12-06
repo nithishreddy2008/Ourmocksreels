@@ -1,3 +1,17 @@
+# Operating rules v3 (6 Dec 2026): these override anything below
+
+Full detail lives in `../CLAUDE.md` (operating instructions), `../brand/BRAND.md` (brand brief) and `../pdfs/README.md` (PDF spec). In short:
+
+1. **Source of truth is now ourmocks.com**, not the old Vercel preview quoted in v1 below. Where v1 and the site disagree, the site wins. Example: v1 says "16 CUET subjects × 15 tests"; on 6 Dec 2026 the site lists 75 planned CUET UG mocks (15 per subject, 5 of 13 subjects). Use the site's numbers and say "planned" until the mocks are live.
+2. **Claude builds every reel and every PDF.** The user approves new styles, posts, and runs ManyChat/DMs.
+3. **Every reel ends with "Comment WORD"** and each keyword sends exactly one PDF or link (map in `../CLAUDE.md`). No reel goes out until its PDF/link exists.
+4. **Hook = fear, then path** (user rule, 29 Nov). Real, sourced numbers only; never "easy exam".
+5. **Exam names carry the year:** CUET UG 2027, IAT 2027, NEST 2027, COMEDK UGET 2027, JEE Main 2027.
+6. **Styles:** professional only (Isometric People Scene, handwritten styles for PYQ/concept reels, Silkscreen Travel Poster, Swiss Motion, Dark Tech Keynote). 16-bit Pixel RPG was rejected on 28 Nov.
+7. **PDFs:** branded A4 template with diagrams from the `diagram-design` skill (OurMocks profile). The first PDF in the new template needs the user's approval as a sample before the rest are made.
+
+---
+
 # OurMocks · Instagram reel strategy (v1, 19 Nov 2026)
 
 **Role:** CMO plan for building OurMocks awareness and leads on Instagram from zero. Everything here is checked against the platform's own words (mocktest-sigma.vercel.app, About page) and this repository.
