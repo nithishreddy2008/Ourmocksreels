@@ -2,7 +2,7 @@
 
 Full detail lives in `../CLAUDE.md` (operating instructions), `../brand/BRAND.md` (brand brief) and `../pdfs/README.md` (PDF spec). In short:
 
-1. **Source of truth is now ourmocks.com**, not the old Vercel preview quoted in v1 below. Where v1 and the site disagree, the site wins. Example: v1 says "16 CUET subjects × 15 tests"; on 6 Dec 2026 the site lists 75 planned CUET UG mocks (15 per subject, 5 of 13 subjects). Use the site's numbers and say "planned" until the mocks are live.
+1. **Source of truth is now ourmocks.com**, not the old Vercel preview quoted in v1 below. Where v1 and the site disagree, the site wins. Exception confirmed by the user on 6 Dec 2026: CUET UG 2027 is **16 subjects × 15 tests = 240** (final; the site will be updated), and the Maths mocks are finished.
 2. **Claude builds every reel and every PDF.** The user approves new styles, posts, and runs ManyChat/DMs.
 3. **Every reel ends with "Comment WORD"** and each keyword sends exactly one PDF or link (map in `../CLAUDE.md`). No reel goes out until its PDF/link exists.
 4. **Hook = fear, then path** (user rule, 29 Nov). Real, sourced numbers only; never "easy exam".

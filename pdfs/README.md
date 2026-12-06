@@ -24,7 +24,7 @@ pdfs/
 3. **The path**: the main diagram (diagram-design).
 4. **The content pages**: PYQ breakdowns, chapter weightage, patterns, timelines; tables in DM Mono with mist `#E9EDF7` stripes.
 5. **What to do this week**: a 3–5 step checklist.
-6. **Practise**: the matching OurMocks series, its pattern and "Test 1 is free" with the link ourmocks.com/test-series. Counts and prices as on the site that day; "planned" while mocks are not live.
+6. **Practise**: the matching OurMocks series, its pattern and "Test 1 is free" with the link ourmocks.com/test-series. Counts per `../brand/BRAND.md` (CUET UG 2027: 16 subjects × 15 tests); prices as on the site that day.
 7. **Sources and disclaimer**: every figure with source and date; "Not affiliated with NTA, the IISERs, NISER, UM-DAE CEBS or COMEDK"; grievance email ourmocks@gmail.com.
 
 Footer on every page: logo mark, "ourmocks.com", page number, keyword.
@@ -46,7 +46,7 @@ Colours, exam colours, fonts and logo: `../brand/BRAND.md`. Newsreader for headi
 ## Queue
 | # | Keyword | PDF | Status |
 |---|---|---|---|
-| 1 | PATH | 2027 exam map: JEE/NEET numbers and the other doors | **sample to the user for approval** |
+| 1 | PATH | 2027 exam map: JEE/NEET numbers and the other doors | **sample built (`path/`), awaiting approval** |
 | 2 | MATHS | CUET UG 2027 Maths PYQ guide | after approval |
 | 3 | IAT | IAT 2027 PYQ guide (rebuild of the user's v1) | after approval |
 | 4 | NEST | NEST 2027 guide | after approval |

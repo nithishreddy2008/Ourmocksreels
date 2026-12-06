@@ -12,13 +12,13 @@ Taken from ourmocks.com (site copy and CSS) on 6 Dec 2026. Check the site again 
 ## Products (as listed on 6 Dec 2026)
 | Series | Mocks | Pattern | Price |
 |---|---|---|---|
-| CUET UG 2027 | 75 planned (15 per subject, 5 of 13 subjects) | 50 Q · 60 min · +5 / −1 | ₹1,499 |
+| CUET UG 2027 | 240 (16 subjects × 15 full tests; final, site to be updated) | 50 Q · 60 min · +5 / −1 | ₹1,499 |
 | IISER IAT 2027 | 25 planned | 60 Q · 180 min · +4 / −1 | ₹1,299 |
 | NEST 2027 | 25 planned | 80 Q · 180 min · +3 / −1 | ₹999 |
 | COMEDK UGET 2027 | 25 planned | 180 Q · 180 min · +1 | ₹1,199 |
 | Combos | — | — | ₹2,199 · ₹2,699 · ₹3,499 |
 
-The site says payments open "within a week". Until mocks are live, say "planned" or "being built" rather than "built".
+CUET UG 2027: 16 subjects × 15 tests = 240 is final (user, 6 Dec 2026); the site still shows the older "75 planned, 5 of 13 subjects" and will be updated. The CUET Maths mocks are finished, so "we built fifteen complete mock tests for Maths" is accurate. For IAT, NEST and COMEDK, use the site's counts.
 
 ## Voice
 Plain, calm, older-sibling. Real numbers with sources. Fear opens the hook; a path closes it. No "easy exam" claims, no guarantees, no invented results. Full voice guide: `instagram/voice.md`.

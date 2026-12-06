@@ -24,7 +24,7 @@ Instructions for anyone (person or agent) making OurMocks reels, carousels and l
 6. Hooks: score with `skills/ig-reel/hookscore.py` (aim 80+) and check the swipe file `instagram/swipe.md`; time with `beats.py` (21–34 s target).
 7. Instagram safe zone: key text between y 230 and 1440 px, right 230 px clear. Burned-in subtitles. At most 5 hashtags.
 8. Checks before delivery: Whisper on every voice line and on the final mix, `readcheck` 0 failures, no black frames, −14 LUFS, earshot listen.
-9. Allowed claims: "reviewed by subject matter experts, PhD scholars and university professors"; test counts exactly as ourmocks.com states them (CUET UG: 15 per subject; IAT, NEST, COMEDK: 25 each, all "planned" as of 6 Dec 2026). No invented ranks, results, testimonials or student counts.
+9. Allowed claims: "reviewed by subject matter experts, PhD scholars and university professors"; CUET UG 2027: 16 subjects × 15 full tests = 240 (final per the user, 6 Dec 2026; the site will be updated to match), Maths mocks finished; IAT, NEST, COMEDK: 25 each as on ourmocks.com. No invented ranks, results, testimonials or student counts.
 
 ## Keyword → PDF / link map
 | Keyword | Sends | Used by | Status |
