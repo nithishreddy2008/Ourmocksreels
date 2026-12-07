@@ -1,6 +1,6 @@
 # OurMocks lead-magnet PDFs: spec
 
-Every reel ends with "Comment WORD". The DM sends one of these PDFs. Claude builds them; the user approves. **Before the first PDF in this template is finished, a sample goes to the user for approval. No other PDF is made until it is approved.**
+Every reel ends with "Comment WORD". The DM sends one of these PDFs. Claude builds them; the user approves. **Template approved 7 Dec 2026 (`path/`, The 2027 Exam Map).** Build every new PDF from it: copy `path/build.py`, keep `_template/ourmocks-pdf.css`.
 
 ## Files
 ```
@@ -10,7 +10,9 @@ pdfs/
     index.html        source
     diagrams/         diagram-design HTML/SVG for this PDF
     OurMocks_<Name>_2027.pdf   exported file sent in DMs
-    SOURCES.md        every number with its source and date checked
+    SOURCES.md        every number with its source and date checked (repo only, not in the PDF)
+    export.sh         HTML -> PDF with headless Chrome
+    glance/           reel assets from ../_template/glance.mjs (page-N.png, fan.png, fan-1..3.png)
 ```
 
 ## Page and layout
@@ -24,8 +26,9 @@ pdfs/
 3. **The path**: the main diagram (diagram-design).
 4. **The content pages**: PYQ breakdowns, chapter weightage, patterns, timelines; tables in DM Mono with mist `#E9EDF7` stripes.
 5. **What to do this week**: a 3–5 step checklist.
-6. **Practise**: the matching OurMocks series, its pattern and "Test 1 is free" with the link ourmocks.com/test-series. Counts per `../brand/BRAND.md` (CUET UG 2027: 16 subjects × 15 tests); prices as on the site that day.
-7. **Sources and disclaimer**: every figure with source and date; "Not affiliated with NTA, the IISERs, NISER, UM-DAE CEBS or COMEDK"; grievance email ourmocks@gmail.com.
+6. **Practise** (last page): the matching OurMocks series, pattern, launch price (regular price struck through), bundles, "Test 1 is free" box with ourmocks.com/test-series, then the short disclaimer ("Not affiliated with NTA, the IISERs, NISER, UM-DAE CEBS or COMEDK", 2026-cycle figures, confirm dates officially, ourmocks@gmail.com). Counts per `../brand/BRAND.md`; **prices read from ourmocks.com/test-series on the day of export.**
+
+**No sources page and no source list in the PDF** (user, 7 Dec 2026). Every number still needs a source: put it in the folder's `SOURCES.md`, which stays in the repo and is never exported.
 
 Footer on every page: logo mark, "ourmocks.com", page number, keyword.
 
@@ -43,10 +46,17 @@ Colours, exam colours, fonts and logo: `../brand/BRAND.md`. Newsreader for headi
 - No "easy exam", no rank or selection guarantees, no testimonials we don't have.
 - Year on every exam name.
 
+## Glance assets for reels
+Every reel shows its PDF (rules in `../CLAUDE.md`, "Reel workflow"). After each export run:
+```
+node pdfs/_template/glance.mjs pdfs/<keyword> 1 <best inside page> <second page>
+```
+Middle-of-reel glance uses one `page-N.png`; the end CTA uses `fan-1/2/3.png` then `fan.png` under "Comment WORD".
+
 ## Queue
 | # | Keyword | PDF | Status |
 |---|---|---|---|
-| 1 | PATH | 2027 exam map: JEE/NEET numbers and the other doors | **sample built (`path/`), awaiting approval** |
+| 1 | PATH | 2027 exam map: JEE/NEET numbers and the other doors | **approved 7 Dec 2026** · glance ready |
 | 2 | MATHS | CUET UG 2027 Maths PYQ guide | after approval |
 | 3 | IAT | IAT 2027 PYQ guide (rebuild of the user's v1) | after approval |
 | 4 | NEST | NEST 2027 guide | after approval |

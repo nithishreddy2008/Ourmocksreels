@@ -126,3 +126,13 @@ table.pick td { padding: 3mm; border-bottom: 1px solid var(--line); vertical-ali
 table.pick td:first-child { font-weight: 650; width: 52mm; }
 .chip { display: inline-block; font-family: var(--mono); font-size: 8.4pt; padding: .7mm 2.2mm; border-radius: 1mm; margin: 0 1.5mm 1mm 0; background: var(--t); color: var(--c); }
 .chip.crowd { --t: #fff; --c: var(--ink2); border: 1px dashed var(--line); }
+
+/* bundles */
+table.series s { color: var(--ink3); font-size: 8pt; margin-left: 1.5mm; }
+.bundles { display: grid; grid-template-columns: 1fr 1fr 1.2fr 1.2fr; gap: 3mm; }
+.bundles div { background: var(--white); border: 1px solid var(--line); border-radius: 2mm; padding: 3.5mm 4mm; display: flex; flex-direction: column; }
+.bundles b { font-size: 10.5pt; font-weight: 650; }
+.bundles i { font-style: normal; font-family: var(--mono); font-size: 7.6pt; color: var(--ink3); margin-top: .8mm; }
+.bundles span { font-family: var(--serif); font-size: 17pt; font-weight: 600; margin-top: auto; padding-top: 2mm; }
+.bundles .all { border-color: var(--blue); background: #EDF2FF; }
+.bundles .all span { color: var(--blue-ink); }

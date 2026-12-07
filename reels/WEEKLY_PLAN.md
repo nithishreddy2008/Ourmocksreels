@@ -7,17 +7,18 @@ v3 keeps the v2 rhythm below and adds the rules from 29 Nov and 6 Dec. The live 
 |---|---|
 | Hooks from the 26 formulas | **Every hook opens on a real fear** (students vs seats, lost marks, a lost year) **and the same post shows the path** |
 | "CUET", "IAT", "NEST" | **Year on every exam name:** CUET UG 2027, IAT 2027, NEST 2027, COMEDK UGET 2027 |
-| PDFs made by the user | **Claude makes the PDFs** in one branded template, with diagrams from `diagram-design`. First one goes to the user as a sample for approval |
+| PDFs made by the user | **Claude makes the PDFs** in one branded template (approved 7 Dec), with diagrams from `diagram-design`. No sources page inside the PDF |
+| Keyword said at the end | **Every reel shows a glance of its PDF**: a 2–3 s page glance mid-reel and the fanned-pages CTA at the end (`CLAUDE.md`, Reel workflow) |
 | Keyword on most reels | **Keyword on every reel**, one keyword = one PDF or link |
 | Cartoon skits in any style | Professional styles only; Pixel RPG rejected 28 Nov |
 
 ## Keyword map and reel status
 | Reel | Keyword | Sends | Reel status | PDF status |
 |---|---|---|---|---|
-| Reel 3 · The Door (IAT 2027) | IAT | IAT 2027 PYQ analysis guide | built | v1 by the user; rebuild in new template |
+| Reel 3 · The Door (IAT 2027) | IAT | IAT 2027 PYQ analysis guide | built; **re-cut to add the PDF glance** once the IAT PDF is rebuilt | v1 by the user; rebuild in new template |
 | Reel 4 · Only CUET (pixel) | MATHS | CUET UG 2027 Maths PYQ guide | rejected, not posted | — |
-| Reel 4 · The Only Door (`reel-04b-only-door`) | MATHS | CUET UG 2027 Maths PYQ guide | built | to build in new template |
-| Reel 5 · 16 lakh vs 18,826 (fear → 5 doors) | PATH | 2027 exam map | to build | **first PDF: sample for approval** |
+| Reel 4 · The Only Door (`reel-04b-only-door`) | MATHS | CUET UG 2027 Maths PYQ guide | built; **re-cut to add the PDF glance** once the Maths PDF is built | to build in new template |
+| Reel 5 · 16 lakh vs 18,826 (fear → 5 doors) | PATH | The 2027 Exam Map | to build, with glance | **done, approved 7 Dec; glance ready** |
 | Reel 6 · CUET UG 2027 Maths PYQ by hand | MATHS | same Maths guide | to build | — |
 | Reel 7 · IAT 2027: 1.86 lakh vs 2,343 seats | IAT | IAT guide | to build | — |
 | NEST 2027 carousel | NEST | NEST 2027 guide | to build | to build |

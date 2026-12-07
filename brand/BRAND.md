@@ -9,14 +9,20 @@ Taken from ourmocks.com (site copy and CSS) on 6 Dec 2026. Check the site again 
 - **Not affiliated** with NTA, the IISERs, NISER, UM-DAE CEBS or COMEDK. Say so in PDFs; never use their logos.
 - **Contact for grievances:** ourmocks@gmail.com. Guides: ourmocks.com/blog (27 guides).
 
-## Products (as listed on 6 Dec 2026)
-| Series | Mocks | Pattern | Price |
-|---|---|---|---|
-| CUET UG 2027 | 240 (16 subjects × 15 full tests; final, site to be updated) | 50 Q · 60 min · +5 / −1 | ₹1,499 |
-| IISER IAT 2027 | 25 planned | 60 Q · 180 min · +4 / −1 | ₹1,299 |
-| NEST 2027 | 25 planned | 80 Q · 180 min · +3 / −1 | ₹999 |
-| COMEDK UGET 2027 | 25 planned | 180 Q · 180 min · +1 | ₹1,199 |
-| Combos | — | — | ₹2,199 · ₹2,699 · ₹3,499 |
+## Products (prices from ourmocks.com/test-series, 7 Dec 2026)
+| Series | Mocks | Pattern | Launch price | Regular |
+|---|---|---|---|---|
+| CUET UG 2027 | 240 (16 subjects × 15 full tests; final, site to be updated) | 50 Q · 60 min · +5 / −1 | ₹1,499 | ₹2,999 |
+| IISER IAT 2027 | 25 | 60 Q · 180 min · +4 / −1 | ₹1,299 | ₹2,599 |
+| NEST 2027 | 25 | 80 Q · 180 min · +3 / −1 | ₹1,299 | ₹2,599 |
+| COMEDK UGET 2027 | 25 | 180 Q · 180 min · +1 | ₹1,299 | ₹2,599 |
+| IAT + NEST combo | — | — | ₹1,999 | ₹5,198 |
+| CUET UG + IAT combo | — | — | ₹2,199 | ₹5,598 |
+| Science Trio (CUET UG + IAT + NEST) | — | — | ₹2,999 | ₹8,197 |
+| All-Access Pass (all 4 exams) | — | — | ₹3,499 | ₹10,796 |
+| Notes | — | — | ₹149 | — |
+
+The site says "All four exams are live now", "Payments will be enabled within a week" and "Prices shown are planned". Re-check before each PDF or caption.
 
 CUET UG 2027: 16 subjects × 15 tests = 240 is final (user, 6 Dec 2026); the site still shows the older "75 planned, 5 of 13 subjects" and will be updated. The CUET Maths mocks are finished, so "we built fifteen complete mock tests for Maths" is accurate. For IAT, NEST and COMEDK, use the site's counts.
 

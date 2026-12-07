@@ -310,29 +310,22 @@ pages.append(f"""
   <p class="eyebrow">06 · Practise for the doors</p>
   <h2>Full-length mocks for the exams beyond JEE and NEET.</h2>
   <table class="series">
-    <tr><th>Series</th><th>Mocks</th><th>Pattern</th><th>Price</th></tr>
-    <tr><td><span class="dot" style="background:var(--cuet)"></span><b>CUET UG 2027</b></td><td class="m">16 subjects × 15 = 240</td><td class="m">50 Q · 60 min · +5 / −1</td><td class="m">₹1,499</td></tr>
-    <tr><td><span class="dot" style="background:var(--iat)"></span><b>IAT 2027</b></td><td class="m">25</td><td class="m">60 Q · 180 min · +4 / −1</td><td class="m">₹1,299</td></tr>
-    <tr><td><span class="dot" style="background:var(--nest)"></span><b>NEST 2027</b></td><td class="m">25</td><td class="m">80 Q · 180 min · +3 / −1</td><td class="m">₹999</td></tr>
-    <tr><td><span class="dot" style="background:var(--comedk)"></span><b>COMEDK UGET 2027</b></td><td class="m">25</td><td class="m">180 Q · 180 min · +1</td><td class="m">₹1,199</td></tr>
+    <tr><th>Series</th><th>Mocks</th><th>Pattern</th><th>Launch price</th></tr>
+    <tr><td><span class="dot" style="background:var(--cuet)"></span><b>CUET UG 2027</b></td><td class="m">16 subjects × 15 = 240</td><td class="m">50 Q · 60 min · +5 / −1</td><td class="m">₹1,499 <s>₹2,999</s></td></tr>
+    <tr><td><span class="dot" style="background:var(--iat)"></span><b>IAT 2027</b></td><td class="m">25</td><td class="m">60 Q · 180 min · +4 / −1</td><td class="m">₹1,299 <s>₹2,599</s></td></tr>
+    <tr><td><span class="dot" style="background:var(--nest)"></span><b>NEST 2027</b></td><td class="m">25</td><td class="m">80 Q · 180 min · +3 / −1</td><td class="m">₹1,299 <s>₹2,599</s></td></tr>
+    <tr><td><span class="dot" style="background:var(--comedk)"></span><b>COMEDK UGET 2027</b></td><td class="m">25</td><td class="m">180 Q · 180 min · +1</td><td class="m">₹1,299 <s>₹2,599</s></td></tr>
   </table>
-  <p class="small" style="margin-top:-2mm">Combos from ₹2,199. Every mock test is reviewed by subject matter experts, PhD scholars and university professors.</p>
-  <div class="ctabox" style="margin-top:6mm"><div><h3>Test 1 of every series is free.</h3><p>Write it under real timing, see your score, then decide.</p></div><span class="url">ourmocks.com/test-series</span></div>
-  <div class="rule"></div>
-  <p class="eyebrow" style="color:var(--ink3)">Sources · checked 6 Dec 2026</p>
-  <ol class="sources">
-    <li>JEE Main 2026: 16,04,854 unique registrations. NTA data, Careers360 (engineering.careers360.com/articles/highest-ever-registration-year-in-jee-mains-2026).</li>
-    <li>JoSAA 2026 seat matrix: 18,826 IIT, 25,162 NIT, 67,323 total. Careers360 (engineering.careers360.com/articles/josaa-2026-seat-matrix-4470-new-seats-added-iits-nits-iiits-gftis).</li>
-    <li>NEET UG 2026: about 22.79 lakh registered. Careers360 News, "NEET UG 2026 concludes; NTA holds exam in 566 cities for 22.79 lakh candidates".</li>
-    <li>MBBS 2026-27: 1,40,664 seats in 839 colleges, NMC matrix. Medical Dialogues (medicaldialogues.in, 140664 MBBS seats).</li>
-    <li>IAT 2026: over 1.86 lakh candidates, 2,343 BS-MS seats, held 7 June 2026. Careers360 News; Orissa Post (PTI).</li>
-    <li>NEST 2026: 257 seats (NISER 200, CEBS 57); exam 6 June 2026. Collegedunia (collegedunia.com/exams/nest); Careers360.</li>
-    <li>Delhi University 2026-27: more than 71,000 UG seats via CUET UG. The Pioneer (dailypioneer.com).</li>
-    <li>CUET UG 2026: 15,68,867 registered. NTA result statistics via PW (pw.live/cuet/exams/cuet-2026-result-statistics).</li>
-    <li>COMEDK UGET 2026: 1,06,769 applications as of 16 Mar 2026 (Deccan Herald); 24,644 engineering seats in revised matrix (Careers360 News); exam 9 May 2026.</li>
-    <li>JEE Main 2027 Session 1: notified 24 Oct 2026, 22–30 Jan 2027 (Careers360 News; one report says 20–28 Jan). CUET UG 2027 expected May 2027 (Careers360).</li>
-  </ol>
-  <p class="disclaimer">OurMocks is an independent mock-test platform. Not affiliated with NTA, the IISERs, NISER, UM-DAE CEBS or COMEDK. Figures are rounded where marked "about" or "~". Exam dates change: always confirm on the official website. Questions or corrections: ourmocks@gmail.com.</p>
+  <p class="eyebrow" style="margin-top:6mm">Write more than one door? Bundles</p>
+  <div class="bundles">
+    <div><b>IAT + NEST</b><span>₹1,999</span></div>
+    <div><b>CUET UG + IAT</b><span>₹2,199</span></div>
+    <div><b>Science Trio</b><i>CUET UG + IAT + NEST</i><span>₹2,999</span></div>
+    <div class="all"><b>All-Access Pass</b><i>all 4 exams</i><span>₹3,499</span></div>
+  </div>
+  <p class="small" style="margin-top:4mm">Every mock follows its exam's official pattern and marking, on an NTA-style test screen, with worked solutions and analysis after each test. Every mock test is reviewed by subject matter experts, PhD scholars and university professors. Launch prices as on ourmocks.com, December 2026.</p>
+  <div class="ctabox" style="margin-top:7mm"><div><h3>Test 1 of every series is free.</h3><p>Write it under real timing, see your score, then decide.</p></div><span class="url">ourmocks.com/test-series</span></div>
+  <p class="disclaimer" style="margin-top:8mm">OurMocks is an independent mock-test platform. Not affiliated with NTA, the IISERs, NISER, UM-DAE CEBS or COMEDK. Figures are from the 2026 admission cycle and rounded where marked "about" or "~". Exam dates change: always confirm on the official website. Questions or corrections: ourmocks@gmail.com.</p>
   {foot(6)}
 </section>""")
 

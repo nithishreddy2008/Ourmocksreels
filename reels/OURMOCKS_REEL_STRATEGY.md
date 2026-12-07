@@ -8,7 +8,8 @@ Full detail lives in `../CLAUDE.md` (operating instructions), `../brand/BRAND.md
 4. **Hook = fear, then path** (user rule, 29 Nov). Real, sourced numbers only; never "easy exam".
 5. **Exam names carry the year:** CUET UG 2027, IAT 2027, NEST 2027, COMEDK UGET 2027, JEE Main 2027.
 6. **Styles:** professional only (Isometric People Scene, handwritten styles for PYQ/concept reels, Silkscreen Travel Poster, Swiss Motion, Dark Tech Keynote). 16-bit Pixel RPG was rejected on 28 Nov.
-7. **PDFs:** branded A4 template with diagrams from the `diagram-design` skill (OurMocks profile). The first PDF in the new template needs the user's approval as a sample before the rest are made.
+7. **PDFs:** branded A4 template with diagrams from the `diagram-design` skill (OurMocks profile); template approved 7 Dec 2026. No sources page in the PDF; prices from ourmocks.com on the day.
+8. **Every reel shows a glance of its PDF** (mid-reel page glance + end CTA with fanned pages) so students comment to get it. Workflow in `../CLAUDE.md`.
 
 ---
 
